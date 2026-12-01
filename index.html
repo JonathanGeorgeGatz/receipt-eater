@@ -183,7 +183,13 @@ footer a{color:var(--mute)}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.insert{visibility:visible}}
 @media print{.bar,.cab,.deck,.actions,.what,footer a{display:none!important} body{background:#fff;color:#000} .px{box-shadow:none;border:1px solid #999} .hero{grid-template-columns:1fr;padding-top:0}}
+
+/* phones: the bar hides "More free tools", so a slim strip above the page leads back to all tools (12-01) */
+.allt-strip{display:none}
+@media (max-width:660px){.allt-strip{display:flex;align-items:center;gap:6px;position:relative;z-index:60;padding:10px max(16px,env(safe-area-inset-left,0px));font-size:14px;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;color:inherit;text-decoration:none;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}}}}
+@media print{.allt-strip{display:none!important}}
 </style></head><body>
+<a class="allt-strip" href="https://jonathangeorgegatz.github.io/tools/">← All free tools</a>
 <header class="bar"><div class="wrap">
   <svg width="26" height="26" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff3ea5" d="M3 3h10v3H8v1H3zM3 9h5v1h5v3H3z"/><path fill="#fff" d="M8 6h1v1H8zM10 6h1v1h-1zM12 6h1v1h-1zM8 9h1v1H8zM10 9h1v1h-1zM12 9h1v1h-1z"/><path fill="#2ee6ff" d="M5 4h2v1H5z"/><path fill="#a8ff3e" d="M0 7h2v2H0z"/></svg>
   <b>The Receipt Eater</b><span class="pill hide-s">runs offline · files stay on your computer</span>
